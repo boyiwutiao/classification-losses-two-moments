@@ -1,0 +1,690 @@
+{
+  "status": "passed",
+  "check_count": 34,
+  "passed_count": 34,
+  "seed": 20261130,
+  "checks": [
+    {
+      "name": "five_loss_quadrature_80_120_240",
+      "passed": true,
+      "status": "passed",
+      "maximum_difference": 1.7985612998927536e-14,
+      "orders": [
+        80,
+        120,
+        240
+      ],
+      "method": "Gauss--Legendre, split at kinks; normal integration on [-12,12]."
+    },
+    {
+      "name": "smooth_loss_Gauss_Hermite_crosscheck",
+      "passed": true,
+      "status": "passed",
+      "maximum_difference": 1.7763568394002505e-15,
+      "orders": [
+        80,
+        120,
+        240
+      ]
+    },
+    {
+      "name": "four_closed_form_risks_against_independent_quadrature",
+      "passed": true,
+      "status": "passed",
+      "maximum_error": 2.6645352591003757e-15,
+      "normal_tail_note": "At |x|>=12 every loss here is bounded by 2(1+x^2); omitted normal-tail risk < 1.2e-29."
+    },
+    {
+      "name": "normal_uniform_benchmark_bounds_and_risks",
+      "passed": true,
+      "status": "passed"
+    },
+    {
+      "name": "chi4_probability_and_first_four_raw_moments",
+      "passed": true,
+      "status": "passed",
+      "measured": [
+        1.0000000000000004,
+        -2.0281356889056967e-16,
+        1.0000000000000009,
+        1.4142135623730967,
+        6.000000000000007
+      ],
+      "expected": [
+        1.0,
+        0.0,
+        1.0,
+        1.4142135623730951,
+        6.0
+      ],
+      "maximum_error": 4.085620730620576e-14
+    },
+    {
+      "name": "chi4_closed_risks_against_quadrature",
+      "passed": true,
+      "status": "passed",
+      "exact_risks": {
+        "square": 2.0,
+        "absolute": 0.7655719720832875,
+        "hinge": 1.1259639510278399
+      },
+      "maximum_error": 1.0880185641326534e-14
+    },
+    {
+      "name": "laplace_probability_and_first_four_raw_moments",
+      "passed": true,
+      "status": "passed",
+      "measured": [
+        0.9999999999999999,
+        -1.9870715316228083e-16,
+        1.0000000000000009,
+        -2.457615274481517e-16,
+        6.000000000000007
+      ],
+      "expected": [
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        6.0
+      ],
+      "maximum_error": 4.1744385725905886e-14
+    },
+    {
+      "name": "laplace_closed_risks_against_quadrature",
+      "passed": true,
+      "status": "passed",
+      "exact_risks": {
+        "square": 2.0,
+        "absolute": 0.7071067811865475,
+        "hinge": 1.085954745769181
+      },
+      "maximum_error": 9.547918011776346e-15
+    },
+    {
+      "name": "t6_probability_and_first_four_raw_moments",
+      "passed": true,
+      "status": "passed",
+      "measured": [
+        1.0000000000000004,
+        -2.0443648401750891e-16,
+        1.0000000000000009,
+        -2.4239711258165764e-16,
+        6.000000000000008
+      ],
+      "expected": [
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        6.0
+      ],
+      "maximum_error": 3.9968028886505635e-14
+    },
+    {
+      "name": "t6_closed_risks_against_quadrature",
+      "passed": true,
+      "status": "passed",
+      "exact_risks": {
+        "square": 2.0,
+        "absolute": 0.75,
+        "hinge": 1.0813776741499455
+      },
+      "maximum_error": 1.0880185641326534e-14
+    },
+    {
+      "name": "additional_laws_full_support_risk_quadrature",
+      "passed": true,
+      "status": "passed",
+      "maximum_differences": {
+        "chi4": 1.2656542480726785e-14,
+        "laplace": 1.0436096431476471e-14,
+        "t6": 1.2656542480726785e-14
+      },
+      "orders": [
+        80,
+        120,
+        240
+      ],
+      "method": "Gauss-Legendre on segments divided at x=0,1. Each infinite tail uses distance u/(1-u) from its finite endpoint, 0<u<1."
+    },
+    {
+      "name": "all_25_risks_between_Jensen_and_sharp_bound",
+      "passed": true,
+      "status": "passed"
+    },
+    {
+      "name": "general_mu_sigma_closed_form_risks",
+      "passed": true,
+      "status": "passed",
+      "maximum_error": 7.105427357601002e-14,
+      "moment_pairs": 6
+    },
+    {
+      "name": "random_discrete_moments",
+      "passed": true,
+      "status": "passed",
+      "maximum_error_or_violation": 1.7763568394002505e-15,
+      "cases": 30,
+      "seed": 20261130
+    },
+    {
+      "name": "random_discrete_main_upper_bound",
+      "passed": true,
+      "status": "passed",
+      "maximum_error_or_violation": 1.7763568394002505e-15,
+      "cases": 30,
+      "seed": 20261130
+    },
+    {
+      "name": "random_discrete_square_equality",
+      "passed": true,
+      "status": "passed",
+      "maximum_error_or_violation": 1.7763568394002505e-15,
+      "cases": 30,
+      "seed": 20261130
+    },
+    {
+      "name": "random_discrete_Jensen_lower",
+      "passed": true,
+      "status": "passed",
+      "maximum_error_or_violation": 4.440892098500626e-16,
+      "cases": 30,
+      "seed": 20261130
+    },
+    {
+      "name": "random_discrete_extremal_attainment",
+      "passed": true,
+      "status": "passed",
+      "maximum_error_or_violation": 1.7763568394002505e-15,
+      "cases": 30,
+      "seed": 20261130
+    },
+    {
+      "name": "random_discrete_abs_W1_lower",
+      "passed": true,
+      "status": "passed",
+      "maximum_error_or_violation": 0,
+      "cases": 30,
+      "seed": 20261130
+    },
+    {
+      "name": "random_discrete_abs_W1_upper",
+      "passed": true,
+      "status": "passed",
+      "maximum_error_or_violation": 0,
+      "cases": 30,
+      "seed": 20261130
+    },
+    {
+      "name": "random_discrete_hinge_W1_lower",
+      "passed": true,
+      "status": "passed",
+      "maximum_error_or_violation": 0,
+      "cases": 30,
+      "seed": 20261130
+    },
+    {
+      "name": "random_discrete_hinge_W1_upper",
+      "passed": true,
+      "status": "passed",
+      "maximum_error_or_violation": 0,
+      "cases": 30,
+      "seed": 20261130
+    },
+    {
+      "name": "random_discrete_smooth_half_W1_upper",
+      "passed": true,
+      "status": "passed",
+      "maximum_error_or_violation": 0,
+      "cases": 30,
+      "seed": 20261130
+    },
+    {
+      "name": "CDF_W1_elementary_checks",
+      "passed": true,
+      "status": "passed"
+    },
+    {
+      "name": "q_zero_variance_zero_and_hinge_s_zero",
+      "passed": true,
+      "status": "passed",
+      "maximum_error": 4.440892098500626e-16
+    },
+    {
+      "name": "finiteness_proof_moment_constructions",
+      "passed": true,
+      "status": "passed",
+      "maximum_moment_error": 6.661338147750939e-16
+    },
+    {
+      "name": "fixed_moment_P_r_moments_and_exact_formulas",
+      "passed": true,
+      "status": "passed",
+      "maximum_error": 0.0
+    },
+    {
+      "name": "subquadratic_lower_endpoint_approach",
+      "passed": true,
+      "status": "passed",
+      "errors_at_r_1024": {
+        "logistic": 0.0004876202133363705,
+        "hinge": 0.0004878044128417969,
+        "normal_loss": 0.0004879007889934672,
+        "absolute": 0.0009765625
+      },
+      "note": "This checks a finite trend, not a proof of a limit."
+    },
+    {
+      "name": "r4_r8_distance_gap_nonmonotonic_example",
+      "passed": true,
+      "status": "passed",
+      "r4": {
+        "W1": 1.125,
+        "logistic_gap": 0.03730183524841091
+      },
+      "r8": {
+        "W1": 1.09375,
+        "logistic_gap": 0.06843969092995017
+      }
+    },
+    {
+      "name": "logistic_gap_supremum_display",
+      "passed": true,
+      "status": "passed"
+    },
+    {
+      "name": "quartic_counterexample",
+      "passed": true,
+      "status": "passed"
+    },
+    {
+      "name": "finite_unattained_upper_bound_construction",
+      "passed": true,
+      "status": "passed",
+      "maximum_risk_error": 4.440892098500626e-16
+    },
+    {
+      "name": "exponential_unboundedness_construction",
+      "passed": true,
+      "status": "passed",
+      "risks": [
+        24.563890245952653,
+        17951.991976592584,
+        39961002990.483604,
+        7.892641475852483e+23
+      ]
+    },
+    {
+      "name": "linear_margin_mean_and_second_moment",
+      "passed": true,
+      "status": "passed"
+    }
+  ],
+  "random_case_parameters": [
+    {
+      "case": 0,
+      "n": 11,
+      "mu": -0.6610557171835956,
+      "sigma": 1.5102266146178258,
+      "q": 1.648568800117586,
+      "W1_to_absolute_extremal": 1.4821370043657665,
+      "W1_to_hinge_extremal": 1.5766016140403207
+    },
+    {
+      "case": 1,
+      "n": 9,
+      "mu": 0.5512074136868954,
+      "sigma": 1.2270957962859845,
+      "q": 1.3452113983185434,
+      "W1_to_absolute_extremal": 0.7283330437986139,
+      "W1_to_hinge_extremal": 0.6189003263201528
+    },
+    {
+      "case": 2,
+      "n": 7,
+      "mu": -0.600504125002814,
+      "sigma": 1.8223750550545599,
+      "q": 1.9187641974537948,
+      "W1_to_absolute_extremal": 1.6585927552159931,
+      "W1_to_hinge_extremal": 2.020945795484525
+    },
+    {
+      "case": 3,
+      "n": 7,
+      "mu": 1.033449780581807,
+      "sigma": 1.904138681887504,
+      "q": 2.166509305044607,
+      "W1_to_absolute_extremal": 1.4703691125999172,
+      "W1_to_hinge_extremal": 0.7534778890564258
+    },
+    {
+      "case": 4,
+      "n": 12,
+      "mu": -0.5527839722451562,
+      "sigma": 1.9513448250937264,
+      "q": 2.0281313434763537,
+      "W1_to_absolute_extremal": 1.6527435094679166,
+      "W1_to_hinge_extremal": 1.8351419106647215
+    },
+    {
+      "case": 5,
+      "n": 12,
+      "mu": -1.3485765780667076,
+      "sigma": 1.2783024442686266,
+      "q": 1.858148520956615,
+      "W1_to_absolute_extremal": 1.072563859694093,
+      "W1_to_hinge_extremal": 1.0378362806181796
+    },
+    {
+      "case": 6,
+      "n": 5,
+      "mu": 1.722443476147992,
+      "sigma": 0.869213085155182,
+      "q": 1.9293374292564192,
+      "W1_to_absolute_extremal": 0.7575418968591612,
+      "W1_to_hinge_extremal": 0.6639203186268633
+    },
+    {
+      "case": 7,
+      "n": 7,
+      "mu": 1.5227874948057816,
+      "sigma": 0.8077625453688655,
+      "q": 1.7237639293237508,
+      "W1_to_absolute_extremal": 0.7281184661952341,
+      "W1_to_hinge_extremal": 0.6373160820387317
+    },
+    {
+      "case": 8,
+      "n": 4,
+      "mu": -0.2208985054131536,
+      "sigma": 1.5298719168522537,
+      "q": 1.5457374394336685,
+      "W1_to_absolute_extremal": 0.6763348350499637,
+      "W1_to_hinge_extremal": 1.5046157740381456
+    },
+    {
+      "case": 9,
+      "n": 6,
+      "mu": 1.3971023863355876,
+      "sigma": 1.765389552568647,
+      "q": 2.251331905833327,
+      "W1_to_absolute_extremal": 1.4219100605473158,
+      "W1_to_hinge_extremal": 1.066649172487409
+    },
+    {
+      "case": 10,
+      "n": 11,
+      "mu": 1.5456593235865987,
+      "sigma": 1.2951692380154776,
+      "q": 2.0165629421596973,
+      "W1_to_absolute_extremal": 0.8716950641266226,
+      "W1_to_hinge_extremal": 0.5464130359530506
+    },
+    {
+      "case": 11,
+      "n": 6,
+      "mu": -0.7373137995350112,
+      "sigma": 1.6168757793513526,
+      "q": 1.7770534389369945,
+      "W1_to_absolute_extremal": 1.0812098886211694,
+      "W1_to_hinge_extremal": 0.46263054058584696
+    },
+    {
+      "case": 12,
+      "n": 10,
+      "mu": 0.41645455992553093,
+      "sigma": 0.7312448138480034,
+      "q": 0.8415184954963074,
+      "W1_to_absolute_extremal": 0.2328201980884258,
+      "W1_to_hinge_extremal": 0.6816921080457194
+    },
+    {
+      "case": 13,
+      "n": 7,
+      "mu": 1.3591218706850763,
+      "sigma": 1.6156391681179503,
+      "q": 2.1112797495669215,
+      "W1_to_absolute_extremal": 1.4343925489979856,
+      "W1_to_hinge_extremal": 0.870318535312659
+    },
+    {
+      "case": 14,
+      "n": 4,
+      "mu": 0.6901434952040224,
+      "sigma": 1.5777371839615062,
+      "q": 1.722078007997085,
+      "W1_to_absolute_extremal": 1.2412278656243676,
+      "W1_to_hinge_extremal": 0.6204846686815434
+    },
+    {
+      "case": 15,
+      "n": 11,
+      "mu": 0.49725224059001794,
+      "sigma": 0.9674555045345097,
+      "q": 1.0877637353883038,
+      "W1_to_absolute_extremal": 0.21664807200960873,
+      "W1_to_hinge_extremal": 0.9395265298480564
+    },
+    {
+      "case": 16,
+      "n": 11,
+      "mu": -0.7364537698831037,
+      "sigma": 1.7886967746657974,
+      "q": 1.934373362842567,
+      "W1_to_absolute_extremal": 1.2264871866847415,
+      "W1_to_hinge_extremal": 1.655664224846738
+    },
+    {
+      "case": 17,
+      "n": 8,
+      "mu": 1.429479367768397,
+      "sigma": 0.7549251549617484,
+      "q": 1.6165776357693298,
+      "W1_to_absolute_extremal": 0.47757419747381263,
+      "W1_to_hinge_extremal": 0.5674122377793306
+    },
+    {
+      "case": 18,
+      "n": 5,
+      "mu": -0.11029193454163311,
+      "sigma": 1.266112812634566,
+      "q": 1.270907536031771,
+      "W1_to_absolute_extremal": 0.6177437813743288,
+      "W1_to_hinge_extremal": 1.30910018694591
+    },
+    {
+      "case": 19,
+      "n": 5,
+      "mu": -1.4212383965588424,
+      "sigma": 1.131875367534854,
+      "q": 1.8168820620737358,
+      "W1_to_absolute_extremal": 1.3019942695740747,
+      "W1_to_hinge_extremal": 1.2706629312127546
+    },
+    {
+      "case": 20,
+      "n": 11,
+      "mu": 0.5375773009287446,
+      "sigma": 1.7658812361862148,
+      "q": 1.8458943346758472,
+      "W1_to_absolute_extremal": 1.3362629776900248,
+      "W1_to_hinge_extremal": 0.6676138961096115
+    },
+    {
+      "case": 21,
+      "n": 5,
+      "mu": 0.528641383793311,
+      "sigma": 1.717714087265116,
+      "q": 1.7972210209787602,
+      "W1_to_absolute_extremal": 1.6765085126396881,
+      "W1_to_hinge_extremal": 1.2603069454642792
+    },
+    {
+      "case": 22,
+      "n": 6,
+      "mu": -0.43349656142654514,
+      "sigma": 0.7520004282033306,
+      "q": 0.8679999497618828,
+      "W1_to_absolute_extremal": 0.6976251374953994,
+      "W1_to_hinge_extremal": 0.7708848978721858
+    },
+    {
+      "case": 23,
+      "n": 9,
+      "mu": -0.030860361610062226,
+      "sigma": 1.5435966682798143,
+      "q": 1.5439051254022207,
+      "W1_to_absolute_extremal": 0.9343346398051153,
+      "W1_to_hinge_extremal": 0.9802177555808587
+    },
+    {
+      "case": 24,
+      "n": 8,
+      "mu": -1.0346468528847412,
+      "sigma": 0.7165746577143564,
+      "q": 1.2585600304565319,
+      "W1_to_absolute_extremal": 0.5700959900979548,
+      "W1_to_hinge_extremal": 0.6215639441470392
+    },
+    {
+      "case": 25,
+      "n": 4,
+      "mu": -1.2890352919761359,
+      "sigma": 1.3930369113958565,
+      "q": 1.8979367272043894,
+      "W1_to_absolute_extremal": 1.4729711407588295,
+      "W1_to_hinge_extremal": 1.5256646367751276
+    },
+    {
+      "case": 26,
+      "n": 8,
+      "mu": -0.6227706614994544,
+      "sigma": 0.5817749304743914,
+      "q": 0.8522355112015404,
+      "W1_to_absolute_extremal": 0.47893996631774494,
+      "W1_to_hinge_extremal": 0.591703735527077
+    },
+    {
+      "case": 27,
+      "n": 4,
+      "mu": 1.2549649041801658,
+      "sigma": 0.6186335001295369,
+      "q": 1.399158432132135,
+      "W1_to_absolute_extremal": 0.4226047876073006,
+      "W1_to_hinge_extremal": 0.2630076715726117
+    },
+    {
+      "case": 28,
+      "n": 10,
+      "mu": 0.35408658868329446,
+      "sigma": 0.6847729453443292,
+      "q": 0.7709029115011308,
+      "W1_to_absolute_extremal": 0.6390306171921767,
+      "W1_to_hinge_extremal": 0.2721765118420184
+    },
+    {
+      "case": 29,
+      "n": 4,
+      "mu": -0.11460561800056812,
+      "sigma": 0.5089095123086189,
+      "q": 0.5216544252620584,
+      "W1_to_absolute_extremal": 0.09388482213565193,
+      "W1_to_hinge_extremal": 0.4813469300185029
+    }
+  ],
+  "fixed_moment_family": [
+    {
+      "r": 1.0,
+      "W1": 0.0,
+      "risks": {
+        "square": 2.0,
+        "logistic": 0.8132616875182228,
+        "hinge": 1.0,
+        "normal_loss": 0.5833154705876862,
+        "absolute": 1.0
+      }
+    },
+    {
+      "r": 1.7320508075688772,
+      "W1": 0.910683602522959,
+      "risks": {
+        "square": 2.0,
+        "logistic": 0.8050738821455707,
+        "hinge": 1.1220084679281461,
+        "normal_loss": 0.5602722776129294,
+        "absolute": 0.5773502691896258
+      }
+    },
+    {
+      "r": 2.0,
+      "W1": 1.0,
+      "risks": {
+        "square": 2.0,
+        "logistic": 0.8015923881807021,
+        "hinge": 1.125,
+        "normal_loss": 0.551329385955282,
+        "absolute": 0.5
+      }
+    },
+    {
+      "r": 4.0,
+      "W1": 1.125,
+      "risks": {
+        "square": 2.0,
+        "logistic": 0.7759598522698119,
+        "hinge": 1.09375,
+        "normal_loss": 0.4990088344549952,
+        "absolute": 0.25
+      }
+    },
+    {
+      "r": 8.0,
+      "W1": 1.09375,
+      "risks": {
+        "square": 2.0,
+        "logistic": 0.7448219965882726,
+        "hinge": 1.0546875,
+        "normal_loss": 0.45520880727016033,
+        "absolute": 0.125
+      }
+    },
+    {
+      "r": 32.0,
+      "W1": 1.029296875,
+      "risks": {
+        "square": 2.0,
+        "logistic": 0.7080952790164298,
+        "hinge": 1.01513671875,
+        "normal_loss": 0.41417768833072816,
+        "absolute": 0.03125
+      }
+    },
+    {
+      "r": 128.0,
+      "W1": 1.0076904296875,
+      "risks": {
+        "square": 2.0,
+        "logistic": 0.6970111242134756,
+        "hinge": 1.003875732421875,
+        "normal_loss": 0.40282418089701366,
+        "absolute": 0.0078125
+      }
+    },
+    {
+      "r": 1024.0,
+      "W1": 1.0009746551513672,
+      "risks": {
+        "square": 2.0,
+        "logistic": 0.6936348007732817,
+        "hinge": 1.0004878044128418,
+        "normal_loss": 0.39943018119042617,
+        "absolute": 0.0009765625
+      }
+    }
+  ],
+  "limitations": [
+    "Numerical checks complement the analytic proofs and are not universal proofs.",
+    "Finite quadrature-order agreement is an accuracy check, not a formal interval-arithmetic certificate."
+  ]
+}

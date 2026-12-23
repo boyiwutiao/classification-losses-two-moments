@@ -1,0 +1,59 @@
+Classification Losses under First Two Moments: Sharp Bounds and Limitations
+
+Environment
+-----------
+Use Python 3.11 or later in a fresh virtual environment. The reference
+run used Python 3.14.3, NumPy 2.3.5 and Matplotlib 3.10.8. After installing
+the dependencies, both scripts run offline and require no external data.
+
+Commands
+--------
+Run the following commands from the repository root.
+
+    python -m pip install -r requirements.txt
+    python numerical_checks.py
+    python make_figures.py
+
+To keep the reference files intact, start in an empty directory with
+only numerical_checks.py, make_figures.py and requirements.txt. Both
+scripts write their outputs beside the scripts and replace existing
+outputs of the same name.
+
+Expected results
+----------------
+1. numerical_checks.py prints "PASSED: 34/34 numerical checks" on success
+   and writes risk_data.json and verification_results.json. A failed
+   check is listed by name and the script returns a nonzero exit code.
+2. make_figures.py reads risk_data.json and writes risk_comparison.pdf,
+   fixed_moment_gap_demo.pdf and a PNG copy of each. To generate only
+   the main figure, use python make_figures.py --risk-only.
+
+Reading the results
+-------------------
+The five laws have mean zero and variance one. The input_definitions
+object in risk_data.json specifies the standardization of each input.
+The risk_comparison array has one row per loss. Each row contains the
+sharp bound and, for each law, the expected loss and its gap from the
+bound. For example, uniform_gap in the logistic row rounds to 0.00335
+and chi4_gap in the hinge row rounds to 0.08114.
+
+Compare the five bounds, 25 risks and 25 gaps with Supplementary Table 2.
+Figure 1 omits the five zero gaps for squared loss. It displays bounds to
+six decimal places and gaps to five. Compute each gap before rounding.
+The supplementary figure varies the parameter r from 1 to 4 in the
+three-point family defined in Supplementary Section 4.
+
+Numerical method
+----------------
+The calculation combines closed formulas and deterministic quadrature.
+For the five-law comparison, the script checks Gauss-Legendre rules with
+80, 120 and 240 nodes per segment. Reported values that use quadrature
+use the 240-node rule. The normal integral is evaluated on [-12, 12].
+Smooth losses are also checked by Gauss-Hermite quadrature. The other
+unbounded inputs use a change of variables on each infinite tail.
+The discrete examples use the fixed random seed 20261130.
+
+Small differences in floating-point arithmetic or PDF metadata can
+occur across platforms. Compare the values at the displayed precision
+and check the plotted labels. The numerical
+checks complement the proofs in the paper.
